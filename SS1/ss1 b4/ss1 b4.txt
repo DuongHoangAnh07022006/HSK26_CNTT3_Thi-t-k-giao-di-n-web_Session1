@@ -1,0 +1,15 @@
+Bước 1: Liệt kê 4 lỗi thiết kế trong bản wireframe cũ
+
+- Màu cam đậm kèm chữ trắng trên toàn giao diện: Vi phạm quy chuẩn wireframe low-fidelity: chỉ dùng bảng mafud den trắng xám để giữ tính chất phác thảo cấu trúc
+
+- Thanh tiêu đề ghi "Order Tracking" và thiếu nút Quay lại (Back): Vi phạm Heuristic #3 (User control and freedom — Quyền kiểm soát và tự do của người dùng) vì người dùng không có lối thoát rõ ràng về trang chủ/màn hình trước, đồng thời thiếu đồng nhất ngôn ngữ tiếng Việt thực tế
+
+- Tiến trình đơn hàng chỉ là dòng chữ tĩnh "Processing..." và thông tin tài xế dùng "Lorem Ipsum" với nút Gọi điện / Nhắn tin 32×32 dp Dòng chữ tĩnh "Processing..." và tên giả "Lorem Ipsum" vi phạm Heuristic #1 (Visibility of system status — Hiển thị trạng thái hệ thống) và quy chuẩn nội dung thực tế tiếng Việt vì không cho biết đơn đang ở chặng nào hay thời gian dự kiến giao. Nút Gọi điện / Nhắn tin 32×32 dp vi phạm quy chuẩn vùng chạm di động tối thiểu 48×48 dp trên Android
+
+- Nút Hủy đơn màu đỏ đặt sát nút Liên hệ hỗ trợ và vẫn bấm được khi quán đã nhận đơn/đang nấu: Vi phạm Heuristic #5 (Error prevention — Phòng ngừa lỗi) và quy tắc nghiệp vụ hủy đơn (quán đã sang chặng 2 Quán đang chuẩn bị món nên không được phép tự hủy tự do, đồng thời đặt sát nút hành động khác dễ gây bấm nhầm)
+
+Bước 2: Dựng lại bản Wirefram Low-Fidelity chuẩn (ảnh đính kèm trong github)
+
+Bước 3: Phân biệt UI/UX:
+
+Khóa nút Hủy đơn khi quán đã nấu và tách xa nút Liên hệ hỗ trợ thuộc phạm vi UX: Việc khóa nút Hủy đơn khi quán đã nấu và đặt tách xa nút Liên hệ hỗ trợ nhằm điều hướng đúng luồng nghiệp vụ, ngăn ngừa lỗi thao tác nhầm và giảm bực bội cho người dùng trong suốt quá trình theo dõi đơn

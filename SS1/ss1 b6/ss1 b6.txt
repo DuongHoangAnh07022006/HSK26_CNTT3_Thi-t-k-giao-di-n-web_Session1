@@ -1,0 +1,11 @@
+Bước 1: Tính số tiền còn thiếu cho 4 giỏ (trình bày trong khung Ghi chú)
+
+· Giỏ A (60.000đ): 100.000đ−60.000đ=40.000đ (còn thiếu 40.000đ để đạt ngưỡng 100.000đ)
+
+· Giỏ B (99.000đ): 100.000đ−99.000đ=1.000đ (còn thiếu 1.000đ để đạt ngưỡng 100.000đ)
+
+· Giỏ C (100.000đ): 100.000đ−100.000đ=0đ (đã đủ ngưỡng 100.000đ)
+
+· Giỏ D (110.000đ→90.000đ sau khi xóa món 20.000đ): 100.000đ−90.000đ=10.000đ (tụt khỏi ngưỡng ưu đãi, còn thiếu 10.000đ để đạt lại 100.000đ)
+
+Bước 2: (ảnh wireframe được đính kèm trong git)

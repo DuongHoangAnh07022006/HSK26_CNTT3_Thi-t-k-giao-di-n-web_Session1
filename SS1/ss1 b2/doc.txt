@@ -1,0 +1,9 @@
+Kiểm tra trạng thái món quá muộn (sau khi bấm Đặt đơn): Luồng cũ kiểm tra "Món còn hàng?" mãi ở cuối sau khi đã thêm vào giỏ và bấm Đặt đơn (như trường hợp đặt lúc 20:10 rồi mới báo hết món), đi ngược nguyên tắc Heuristic #5 (Phòng ngừa lỗi) là phát hiện và ngăn chặn lỗi sớm trước khi người dùng đi sâu vào bước đặt/thanh toán.Bước 1: Chỉ ra 3 lỗi logic trong sơ đồ cũ: - Lỗi 1: Thiếu mũi tên điều hướng ở nhánh Không của "Quán đang mở?": Nhánh Không bị bỏ trống không nối tới đâu, khiến luồng bị kẹt khi quán đã đóng cửa (ví dụ đặt lúc 21:45, sau mốc nhận đơn 21:30) - Lỗi 2: Nhánh Hết hàng dừng hẳn ở màn hình thông báo (lỗi màn hình cụt / Dead End): Khi gặp món hết hàng, luồng kết thúc đột ngột mà không có lối thoát hoặc nút quay lại, làm người dùng bị đứt quãng trải nghiệm thay vì được gợi ý quán hoặc món tương tự - Lỗi 3: Kiểm tra trạng thái món quá muộn (sau khi bấm Đặt đơn): Luồng cũ kiểm tra "Món còn hàng?" mãi ở cuối sau khi đã thêm vào giỏ và bấm Đặt đơn (như trường hợp đặt lúc 20:10 rồi mới báo hết món), đi ngược nguyên tắc Heuristic #5 (Phòng ngừa lỗi) là phát hiện và ngăn chặn lỗi sớm trước khi người dùng đi sâu vào bước đặt/thanh toán
+
+Bước 2: Vẽ lại sơ đồ User Flow
+
+(ảnh được đính kèm trong github)
+
+Bước 3: Thử luồng với 1 ca kiểm thử
+
+(ảnh được đính kèm trong github)

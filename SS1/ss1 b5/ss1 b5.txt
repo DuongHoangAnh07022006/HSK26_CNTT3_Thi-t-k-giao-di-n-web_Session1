@@ -1,0 +1,15 @@
+Bước 1: 3 điểm hạn chế của sơ đồ cũ:
+
+- Không kiểm tra trạng thái đơn hàng trước khi cho đổi: Sơ đồ cũ cho bấm đổi địa chỉ bất kể tài xế đã lấy hàng và đang đi giao hay chưa, vi phạm Heuristic #5 (Phòng ngừa lỗi từ sớm) và quy tắc nghiệp vụ khóa đổi khi tài xế đã nhận hàng
+
+- Thiếu nút quay lại / lối thoát ở bước nhập địa chỉ mới: Nếu khách đổi ý và muốn giữ nguyên địa chỉ cũ ngay tại màn hình nhập địa chỉ mới, sơ đồ cũ không có nhánh hủy/quay lại, vi phạm Heuristic #3 (Lối thoát khẩn cấp / Nút quay lại).
+
+- Nhánh báo lỗi bị cụt và thiếu giải thích: Khi địa chỉ mới nằm ngoài bán kính 5km, hệ thống chỉ báo lỗi ngắn gọn rồi dừng hẳn mà không giải thích nguyên nhân khoảng cách hay cho nhập lại địa chỉ khác, vi phạm Heuristic #9 (Thông báo lỗi rõ ràng, có lối ra).
+
+Bước 2: Vẽ lại User Flow hoàn chỉnh
+
+(Đính kèm ảnh user flow trong git)
+
+Bước 3: Viết thông báo lỗi thân thiện khi địa chỉ mới cách 7,2km
+
+Thông báo lỗi (áp dụng Heuristic #9): Địa chỉ cách quán 7,2 km, vượt giới hạn 5 km. Vui lòng chọn địa chỉ gần hơn. (79 ký tự)

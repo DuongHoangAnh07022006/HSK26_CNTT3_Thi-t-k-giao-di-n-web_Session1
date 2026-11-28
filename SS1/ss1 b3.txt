@@ -1,0 +1,14 @@
+1. Nút bấm chính (CTA)
+- Chữ hiển thị hiện tại: Gửi dữ liệu
+- Bước 1 (Chẩn đoán lỗi): Sử dụng từ ngữ kỹ thuật khô khan, không thể hiện rõ hành động đặt món và thiếu tổng tiền thanh toán.
+- Bước 2 (Chữ viết mới): Đặt hàng - 88.000đ (18/20 ký tự)
+
+2. Nhắc ưu đãi phí ship
+- Chữ hiển thị hiện tại: Bạn chọn chưa đủ món nên không được giảm phí giao hàng!
+- Bước 1 (Chẩn đoán lỗi): Giọng văn tiêu cực, mang tính đổ lỗi cho khách hàng và không cho biết cụ thể cần mua thêm bao nhiêu để nhận ưu đãi.
+- Bước 2 (Chữ viết mới): Chọn thêm 28.000đ để giảm ngay 15.000đ phí giao hàng! (53/60 ký tự)
+
+3. Báo ví không đủ tiền
+- Chữ hiển thị hiện tại: Lỗi 402: Payment_Declined. Giao dịch bị từ chối.
+- Bước 1 (Chẩn đoán lỗi): Dùng mã lỗi kỹ thuật và tiếng Anh gây hoang mang, không nêu rõ nguyên nhân và thiếu hướng dẫn khắc phục (vi phạm Heuristic #9).
+- Bước 2 (Chữ viết mới): Số dư ví không đủ. Nạp thêm hoặc chọn phương thức khác. (55/60 ký tự)
